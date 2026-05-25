@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="四级通关攻略 - 科学备考方法，帮你轻松通过大学英语四级考试">
+    <meta name="theme-color" content="#3B82F6">
+    <title>四级通关攻略 | 科学备考，轻松425+</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3B82F6;
+            --primary-light: #60A5FA;
+            --primary-dark: #1D4ED8;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --background: #F8FAFC;
+            --card-bg: #FFFFFF;
+            --text: #1E293B;
+            --text-secondary: #64748B;
+            --text-muted: #94A3B8;
+            --border: #E2E8F0;
+            --shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* 导航 */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 12px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            background: rgba(248, 250, 252, 0.98);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+            background: var(--primary);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.2s;
+            padding: 8px 12px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:active {
+            color: var(--primary);
+            background: rgba(59, 130, 246, 0.1);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 100px 16px 48px;
+            text-align: center;
+            background: linear-gradient(180deg, #EFF6FF 0%, var(--background) 100%);
+            position: relative;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: white;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--primary);
+            box-shadow: var(--shadow);
+            margin-bottom: 24px;
+        }
+
+        .hero-title {
+            font-size: clamp(32px, 8vw, 56px);
+            font-weight: 900;
+            letter-spacing: -1px;
+            color: var(--text);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .hero-title span {
+            color: var(--primary);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(16px, 4vw, 20px);
+            font-weight: 400;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+            padding: 0 8px;
+        }
+
+        .hero-desc {
+            font-size: 14px;
+            font-weight: 400;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            max-width: 500px;
+            padding: 0 16px;
+            line-height: 1.7;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .hero-stat {
+            text-align: center;
+            min-width: 70px;
+        }
+
+        .hero-stat-value {
+            font-size: clamp(24px, 6vw, 32px);
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .hero-stat-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 12px;
+            flex-direction: column;
+            width: 100%;
+            max-width: 320px;
+            padding: 0 16px;
+        }
+
+        .btn {
+            padding: 14px 24px;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            min-height: 48px;
+            -webkit-touch-callout: none;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+        }
+
+        .btn-primary:hover,
+        .btn-primary:active {
+            background: var(--primary-dark);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--text);
+            border: 1.5px solid var(--border);
+        }
+
+        .btn-secondary:hover,
+        .btn-secondary:active {
+            border-color: var(--primary);
+            color: var(--primary);
+            background: rgba(59, 130, 246, 0.05);
+        }
+
+        /* 板块容器 */
+        .section {
+            padding: 48px 16px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-size: clamp(24px, 6vw, 32px);
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .section-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            padding: 0 8px;
+        }
+
+        /* 技巧卡片 */
+        .technique-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .technique-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+        }
+
+        .technique-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .technique-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .technique-title-group {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .technique-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 2px;
+        }
+
+        .technique-subtitle {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .technique-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .technique-item {
+            padding: 16px;
+            background: #F8FAFC;
+            border-radius: 10px;
+            border-left: 3px solid var(--primary);
+        }
+
+        .technique-item-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .technique-number {
+            width: 26px;
+            height: 26px;
+            background: var(--primary);
+            color: white;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .technique-item-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text);
+            line-height: 1.4;
+        }
+
+        .technique-item-desc {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        /* 案例框 */
+        .case-box {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 14px;
+            margin-top: 12px;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .case-label {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--primary);
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .case-content {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .case-content .highlight {
+            background: #DBEAFE;
+            color: var(--primary-dark);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 500;
+            font-size: 12px;
+        }
+
+        .case-content .correct {
+            color: var(--success);
+            font-weight: 600;
+        }
+
+        .case-content .wrong {
+            color: #EF4444;
+            text-decoration: line-through;
+        }
+
+        /* 标签 */
+        .tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            padding: 4px 10px;
+            background: #DBEAFE;
+            color: var(--primary-dark);
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            margin-right: 6px;
+            margin-bottom: 6px;
+        }
+
+        .tag-success {
+            background: #D1FAE5;
+            color: #047857;
+        }
+
+        .tag-warning {
+            background: #FEF3C7;
+            color: #B45309;
+        }
+
+        /* 模板框 */
+        .template-box {
+            background: linear-gradient(135deg, #EFF6FF 0%, #F0FDF4 100%);
+            border: 1.5px solid #BFDBFE;
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 16px;
+        }
+
+        .template-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .template-content {
+            font-size: 13px;
+            color: var(--text);
+            line-height: 1.8;
+            word-wrap: break-word;
+        }
+
+        /* 战术表 */
+        .tactics-section {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+        }
+
+        .tactics-table {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .tactics-row {
+            display: grid;
+            grid-template-columns: 44px 1fr auto;
+            gap: 12px;
+            align-items: center;
+            padding: 14px;
+            background: #F8FAFC;
+            border-radius: 10px;
+        }
+
+        .tactics-order {
+            width: 36px;
+            height: 36px;
+            background: var(--primary);
+            color: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 800;
+        }
+
+        .tactics-info {
+            min-width: 0;
+        }
+
+        .tactics-name {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 4px;
+        }
+
+        .tactics-action {
+            font-size: 12px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        .tactics-time {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--primary);
+            background: #DBEAFE;
+            padding: 6px 12px;
+            border-radius: 20px;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        /* 提示框 */
+        .tip-box {
+            background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
+            border: 1.5px solid #F59E0B;
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 20px;
+        }
+
+        .tip-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #B45309;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .tip-content {
+            font-size: 13px;
+            color: #92400E;
+            line-height: 1.7;
+        }
+
+        /* 页脚 */
+        footer {
+            background: var(--text);
+            color: white;
+            padding: 40px 16px;
+            text-align: center;
+        }
+
+        .footer-quote {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .footer-desc {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 24px;
+        }
+
+        .footer-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 12px 24px;
+            background: var(--primary);
+            color: white;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+            min-height: 44px;
+        }
+
+        .footer-cta:hover,
+        .footer-cta:active {
+            background: var(--primary-light);
+        }
+
+        /* 平板适配 */
+        @media (min-width: 640px) {
+            nav {
+                padding: 16px 24px;
+            }
+
+            .nav-links a {
+                padding: 10px 16px;
+                font-size: 15px;
+            }
+
+            .hero {
+                padding: 120px 24px 64px;
+            }
+
+            .cta-group {
+                flex-direction: row;
+                width: auto;
+                max-width: none;
+            }
+
+            .btn {
+                width: auto;
+                padding: 14px 28px;
+            }
+
+            .section {
+                padding: 64px 24px;
+            }
+
+            .technique-card {
+                padding: 24px;
+            }
+
+            .tactics-row {
+                grid-template-columns: 48px 1fr auto 2fr;
+                gap: 16px;
+                padding: 16px;
+            }
+
+            .tactics-order {
+                width: 40px;
+                height: 40px;
+                font-size: 18px;
+            }
+
+            .tactics-name {
+                font-size: 16px;
+            }
+
+            .tactics-time {
+                font-size: 13px;
+                padding: 8px 14px;
+            }
+
+            .tactics-action {
+                font-size: 14px;
+            }
+        }
+
+        /* 桌面端适配 */
+        @media (min-width: 1024px) {
+            nav {
+                padding: 16px 48px;
+                max-width: 1200px;
+                left: 50%;
+                transform: translateX(-50%);
+                border-radius: 0 0 16px 16px;
+                border: 1px solid var(--border);
+                border-top: none;
+            }
+
+            .hero {
+                padding: 140px 48px 80px;
+            }
+
+            .hero-stats {
+                gap: 48px;
+            }
+
+            .section {
+                padding: 80px 48px;
+                max-width: 900px;
+            }
+
+            .technique-grid {
+                gap: 20px;
+            }
+
+            .technique-card {
+                padding: 32px;
+            }
+
+            .technique-icon {
+                width: 52px;
+                height: 52px;
+                font-size: 26px;
+            }
+
+            .technique-name {
+                font-size: 20px;
+            }
+
+            .technique-item {
+                padding: 20px;
+            }
+
+            .case-box {
+                padding: 16px;
+            }
+
+            .tactics-section {
+                padding: 32px;
+            }
+
+            .tactics-row {
+                padding: 20px 24px;
+            }
+        }
+
+        /* 横屏手机适配 */
+        @media (max-height: 500px) and (orientation: landscape) {
+            .hero {
+                padding-top: 80px;
+                min-height: auto;
+            }
+
+            .hero-title {
+                font-size: 28px;
+            }
+        }
+
+        /* 深色模式支持 */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --background: #0F172A;
+                --card-bg: #1E293B;
+                --text: #F1F5F9;
+                --text-secondary: #94A3B8;
+                --text-muted: #64748B;
+                --border: #334155;
+            }
+
+            nav {
+                background: rgba(15, 23, 42, 0.98);
+            }
+
+            .hero {
+                background: linear-gradient(180deg, #1E293B 0%, var(--background) 100%);
+            }
+
+            .hero-badge {
+                background: var(--card-bg);
+            }
+
+            .technique-item {
+                background: #334155;
+            }
+
+            .case-box {
+                background: var(--card-bg);
+            }
+
+            .tactics-row {
+                background: #334155;
+            }
+
+            .btn-secondary {
+                background: var(--card-bg);
+                border-color: var(--border);
+            }
+
+            .template-box {
+                background: linear-gradient(135deg, #1E3A5F 0%, #1A4D3E 100%);
+                border-color: #3B82F6;
+            }
+
+            .template-content {
+                color: #F1F5F9;
+            }
+
+            .template-content .highlight {
+                background: #3B82F6;
+                color: white;
+            }
+
+            .tip-box {
+                background: linear-gradient(135deg, #78350F 0%, #92400E 100%);
+                border-color: #F59E0B;
+            }
+
+            .tip-title {
+                color: #FCD34D;
+            }
+
+            .tip-content {
+                color: #FDE68A;
+            }
+
+            .hero-badge {
+                background: var(--card-bg);
+                border: 1px solid var(--border);
+            }
+
+            footer {
+                background: #0F172A;
+                border-top: 1px solid var(--border);
+            }
+
+            .footer-quote {
+                color: #F1F5F9;
+            }
+
+            .footer-desc {
+                color: rgba(241, 245, 249, 0.7);
+            }
+
+            .footer-cta {
+                background: var(--primary);
+            }
+        }
+
+        /* 打印样式 */
+        @media print {
+            nav,
+            .cta-group,
+            .footer-cta {
+                display: none;
+            }
+
+            .hero {
+                padding: 20px;
+                min-height: auto;
+            }
+
+            .technique-card {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+        }
+
+        /* 减少动画 */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            html {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航 -->
+    <nav>
+        <div class="logo">
+            <div class="logo-icon">📚</div>
+            四级通关攻略
+        </div>
+        <div class="nav-links">
+            <a href="#techniques">备考技巧</a>
+            <a href="#tactics">时间规划</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-badge">
+            <span>✨</span>
+            <span>科学备考 · 高效提分</span>
+        </div>
+        
+        <h1 class="hero-title">
+            425分，<span>轻松拿下</span>
+        </h1>
+        
+        <p class="hero-subtitle">用对方法，基础薄弱也能顺利通关</p>
+        <p class="hero-desc">不需要死记硬背，不需要完美英语。掌握出题规律，聪明备考，一次过关。</p>
+
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <div class="hero-stat-value">35%</div>
+                <div class="hero-stat-label">听力占比</div>
+            </div>
+            <div class="hero-stat">
+                <div class="hero-stat-value">20%</div>
+                <div class="hero-stat-label">阅读占比</div>
+            </div>
+            <div class="hero-stat">
+                <div class="hero-stat-value">30%</div>
+                <div class="hero-stat-label">写译占比</div>
+            </div>
+        </div>
+
+        <div class="cta-group">
+            <a href="#techniques" class="btn btn-primary">开始备考 →</a>
+            <a href="#tactics" class="btn btn-secondary">查看时间规划</a>
+        </div>
+    </section>
+
+    <!-- 核心技巧 -->
+    <section class="section" id="techniques">
+        <div class="section-header">
+            <div class="section-label">Study Smart</div>
+            <h2 class="section-title">四大板块备考技巧</h2>
+            <p class="section-desc">针对四级考试特点，总结的高效解题方法，帮你少走弯路</p>
+        </div>
+
+        <div class="technique-grid">
+            <!-- 听力板块 -->
+            <div class="technique-card">
+                <div class="technique-header">
+                    <div class="technique-icon" style="background: #DBEAFE;">🎧</div>
+                    <div class="technique-title-group">
+                        <div class="technique-name">听力理解</div>
+                        <div class="technique-subtitle">占比35% · 掌握技巧是关键</div>
+                    </div>
+                </div>
+
+                <div class="technique-list">
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">1</div>
+                            <div class="technique-item-title">短选项：听到什么选什么</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            选项很短（时间、地点、人名）时，录音念什么就选什么，不需要过度思考。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">💡 实战示例</div>
+                            <div class="case-content">
+                                选项：In the <span class="highlight">library</span><br>
+                                录音提到 library → <span class="correct">直接选这个选项</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">2</div>
+                            <div class="technique-item-title">长选项：找同义替换</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            长句子选项中，和录音完全一样的词往往是干扰项。正确答案通常是意思相同但用词不同的选项。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">💡 实战示例</div>
+                            <div class="case-content">
+                                录音：stuck at airport because of <span class="highlight">severe blizzard</span><br>
+                                选项A：flight was <span class="wrong">canceled</span>（原文未提及）<br>
+                                选项B：transportation was <span class="correct">delayed</span> due to bad weather<br><br>
+                                解析：blizzard（暴风雪）→ bad weather，stuck（被困）→ delayed（延误）<br>
+                                <span class="correct">正确答案：B</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">3</div>
+                            <div class="technique-item-title">转折词后是重点</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            听到 But / However / Unfortunately 等转折词时，后面的内容通常是答案所在。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">💡 实战示例</div>
+                            <div class="case-content">
+                                录音："I wanted to join the party. <span class="highlight">But</span> the exam is tomorrow."<br>
+                                前面说 party → 可能是干扰<br>
+                                But 后面说 exam → <span class="correct">这才是重点</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">4</div>
+                            <div class="technique-item-title">数字题：选修正后的</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            涉及时间、价格、数量的题目，第一个听到的数字通常是干扰项，修正后的数字才是答案。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">💡 实战示例</div>
+                            <div class="case-content">
+                                录音："The show starts at 7:00, <span class="highlight">but</span> it will be delayed to 7:30."<br>
+                                选项有 7:00 和 7:30<br>
+                                <span class="correct">正确答案：7:30（修正后的时间）</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 仔细阅读板块 -->
+            <div class="technique-card">
+                <div class="technique-header">
+                    <div class="technique-icon" style="background: #D1FAE5;">📖</div>
+                    <div class="technique-title-group">
+                        <div class="technique-name">仔细阅读</div>
+                        <div class="technique-subtitle">占比20% · 单题14.2分 · 性价比最高</div>
+                    </div>
+                </div>
+
+                <div class="technique-list">
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">1</div>
+                            <div class="technique-item-title">定位词快速扫描</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            先看题干，圈出定位词：大写字母（人名地名）、数字（年份百分比）、连字符词（如 low-income）。拿着这些词回原文快速定位。
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">2</div>
+                            <div class="technique-item-title">只看关键位置</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            定位到段落后，只看：首句 + 转折句 + 尾句。例子和数据堆砌可以快速跳过。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">💡 实战示例</div>
+                            <div class="case-content">
+                                题干：What did <span class="highlight">Harvard study</span> find?<br>
+                                定位到第三段 → 跳过 Professor Green 的个人观点<br>
+                                找到 <span class="highlight">However</span> 后面："6 hours is <span class="highlight">enough</span>"<br>
+                                选项：sufficient for adults（enough 的同义替换）<br>
+                                <span class="correct">正确答案</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">3</div>
+                            <div class="technique-item-title">委婉词优先选</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            正确选项通常用词委婉客观，错误选项往往绝对化。
+                        </div>
+                        <div style="margin-top: 10px;">
+                            <span class="tag tag-success">✓ may</span>
+                            <span class="tag tag-success">✓ can</span>
+                            <span class="tag tag-success">✓ some</span>
+                            <span class="tag tag-success">✓ partly</span>
+                            <span class="tag tag-warning">✗ all</span>
+                            <span class="tag tag-warning">✗ must</span>
+                            <span class="tag tag-warning">✗ never</span>
+                            <span class="tag tag-warning">✗ only</span>
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">4</div>
+                            <div class="technique-item-title">警惕无中生有</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            选项内容看起来很有道理、符合常识，但原文根本没提到，这种选项不能选。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">💡 实战示例</div>
+                            <div class="case-content">
+                                原文：讲全球变暖的工业排放<br>
+                                选项：We should ride bicycles to save the planet<br>
+                                分析：虽然这句话很对，但原文<span class="wrong">根本没提骑自行车</span><br>
+                                <span class="correct">不能选</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 长篇匹配板块 -->
+            <div class="technique-card">
+                <div class="technique-header">
+                    <div class="technique-icon" style="background: #FEF3C7;">🧩</div>
+                    <div class="technique-title-group">
+                        <div class="technique-name">长篇匹配</div>
+                        <div class="technique-subtitle">占比10% · 技巧性最强 · 容易满分</div>
+                    </div>
+                </div>
+
+                <div class="technique-list">
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">1</div>
+                            <div class="technique-item-title">双词重合定位法</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            题干中的长难词 + 数字/大写字母，同时在某个段落出现，这个段落就是答案。只出现一个词的段落通常是干扰项。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">💡 实战示例</div>
+                            <div class="case-content">
+                                题干：<span class="highlight">tax-free</span> policies in <span class="highlight">2023</span><br>
+                                B段：只有 2023，没有 tax-free → <span class="wrong">不选</span><br>
+                                G段：同时有 tax-free + 2023 → <span class="correct">正确答案</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">2</div>
+                            <div class="technique-item-title">长难词当图形找</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            遇到超过10个字母的生僻词，不需要理解意思，直接当成"图形"在段落里扫描找一模一样的形状。
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">3</div>
+                            <div class="technique-item-title">必有段落复选</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            题目说明"有些段落可以选两次"。根据历年真题，E/F/G 段信息量大，通常会被选两次。如果做出来没有重复，说明可能中了干扰项，建议回头检查。
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 写作翻译板块 -->
+            <div class="technique-card">
+                <div class="technique-header">
+                    <div class="technique-icon" style="background: #FCE7F3;">✍️</div>
+                    <div class="technique-title-group">
+                        <div class="technique-name">写作与翻译</div>
+                        <div class="technique-subtitle">占比30% · 卷面整洁很重要</div>
+                    </div>
+                </div>
+
+                <div class="technique-list">
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">1</div>
+                            <div class="technique-item-title">字迹工整清晰</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            阅卷老师平均每篇作文只看10秒。字写大一些、圆润一些，字与字之间空出半个字母的距离，给阅卷老师良好的第一印象。
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">2</div>
+                            <div class="technique-item-title">标点符号规范</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            英文标点规则：逗号和句号后面必须空一格。英文没有书名号《》和顿号、。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">✓ 正确示范</div>
+                            <div class="case-content">
+                                <span class="wrong">✗</span> I like《Harry Potter》,apples、bananas.<br>
+                                <span class="correct">✓</span> I like Harry Potter, apples and bananas.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">3</div>
+                            <div class="technique-item-title">万能句型直接套用</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            作文第二段写原因时，无论题目是什么，都可以直接套用以下句型：
+                        </div>
+                        <div class="template-box">
+                            <div class="template-title">📌 建议背诵</div>
+                            <div class="template-content">
+                                <strong>好处类：</strong><br>
+                                It plays an irreplaceable role in <span class="highlight">widening our horizons</span>, <span class="highlight">enriching our spiritual world</span>, and making us more competitive in the future.<br><br>
+                                <strong>危害类：</strong><br>
+                                It will exert a passive impact on our physical health, interrupt our normal life, and psychological development.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">4</div>
+                            <div class="technique-item-title">翻译：拆分长句</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            中文长句不要硬翻。数一下有几个动作，拆成几句简单句，每句用初中词汇，确保语法正确。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">💡 实战示例</div>
+                            <div class="case-content">
+                                <strong>中文：</strong>中国红是传统文化象征，代表好运繁荣，春节人们用红灯笼装饰房子。<br><br>
+                                <span class="wrong">✗ 硬翻长句</span>（语法容易出错）<br><br>
+                                <span class="correct">✓ 拆成三句：</span><br>
+                                ① China Red is a symbol of traditional culture.<br>
+                                ② It means good luck and prosperity.<br>
+                                ③ People use red lanterns to decorate houses in Spring Festival.<br><br>
+                                结果：语法全对，意思清晰，得分更高
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="technique-item">
+                        <div class="technique-item-header">
+                            <div class="technique-number">5</div>
+                            <div class="technique-item-title">不会的词用解释法</div>
+                        </div>
+                        <div class="technique-item-desc">
+                            遇到不会翻译的词，用简单词解释它的意思，比写错词得分更高。
+                        </div>
+                        <div class="case-box">
+                            <div class="case-label">💡 应急技巧</div>
+                            <div class="case-content">
+                                不会写"高铁" → the fast train / the train that runs very fast<br>
+                                不会写"二维码" → the square black and white code<br>
+                                不会写"共享单车" → the bikes that people can share
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 战术表 -->
+    <section class="section" id="tactics">
+        <div class="section-header">
+            <div class="section-label">Time Management</div>
+            <h2 class="section-title">考场时间规划</h2>
+            <p class="section-desc">125分钟合理分配，把精力放在回报率最高的题目上</p>
+        </div>
+
+        <div class="tactics-section">
+            <div class="tactics-table">
+                <div class="tactics-row">
+                    <div class="tactics-order">1</div>
+                    <div class="tactics-info">
+                        <div class="tactics-name">写作</div>
+                        <div class="tactics-action">默写万能句型，字迹工整，注意标点规范</div>
+                    </div>
+                    <div class="tactics-time">30分钟</div>
+                </div>
+                <div class="tactics-row">
+                    <div class="tactics-order">2</div>
+                    <div class="tactics-info">
+                        <div class="tactics-name">听力</div>
+                        <div class="tactics-action">边听边涂卡，注意转折词后的内容</div>
+                    </div>
+                    <div class="tactics-time">25分钟</div>
+                </div>
+                <div class="tactics-row">
+                    <div class="tactics-order">3</div>
+                    <div class="tactics-info">
+                        <div class="tactics-name">仔细阅读</div>
+                        <div class="tactics-action">重点投入，单题14.2分，用定位词法仔细做</div>
+                    </div>
+                    <div class="tactics-time">20分钟</div>
+                </div>
+                <div class="tactics-row">
+                    <div class="tactics-order">4</div>
+                    <div class="tactics-info">
+                        <div class="tactics-name">长篇匹配</div>
+                        <div class="tactics-action">用双词重合法快速扫描，争取全对</div>
+                    </div>
+                    <div class="tactics-time">15分钟</div>
+                </div>
+                <div class="tactics-row">
+                    <div class="tactics-order">5</div>
+                    <div class="tactics-info">
+                        <div class="tactics-name">翻译</div>
+                        <div class="tactics-action">拆分长句，用简单词确保语法正确</div>
+                    </div>
+                    <div class="tactics-time">15分钟</div>
+                </div>
+                <div class="tactics-row">
+                    <div class="tactics-order">6</div>
+                    <div class="tactics-info">
+                        <div class="tactics-name">选词填空</div>
+                        <div class="tactics-action">性价比低，快速完成或全选同一选项</div>
+                    </div>
+                    <div class="tactics-time">5分钟</div>
+                </div>
+            </div>
+
+            <div class="tip-box">
+                <div class="tip-title">💡 温馨提示</div>
+                <div class="tip-content">
+                    任何阅读题，如果找了2分钟还没在原文找到定位，建议先凭直觉选一个，标记后继续做下一题。<br><br>
+                    把时间留给更有把握的题目，确保所有题目都做完，比死磕一道题更重要。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-quote">相信自己，425分触手可及</div>
+        <div class="footer-desc">掌握方法 + 保持心态 = 顺利通关</div>
+        <a href="#techniques" class="footer-cta">回到顶部 ↑</a>
+    </footer>
+
+</body>
+</html>
